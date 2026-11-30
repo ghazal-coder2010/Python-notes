@@ -1,4 +1,4 @@
-Python is general_purpose programming language.
+Python is a general_purpose programming language.
 known for its simplicity and ease of use.
 This ease of use has made python the most popular programming language in modern times.
 Python is used in many fields like data science and machine learning,web development, scripting, automation and much more. 
